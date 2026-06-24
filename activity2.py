@@ -1,0 +1,6 @@
+print("My Daily Routine")
+print("I wake up at 7:30AM")
+print("I go to school at 12pm")
+print("I  play with my friends in the evening")
+print("I will study for 2 hours in the night")
+print("Total study hours in a week",2 * 7)
